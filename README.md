@@ -1,5 +1,7 @@
 # 📊 Call Center Performance Dashboard (Power BI)
 
+Built for the PwC Power BI virtual case experience (Task 1: Call Center Manager), on its practice data.
+
 ## 📌 Problem Statement
 Call centers handle high volumes of customer interactions, making it challenging to monitor performance, maintain service quality, and optimize agent efficiency.
 
